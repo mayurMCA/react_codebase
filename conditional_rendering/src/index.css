@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 180px;
+  background: #f2f2f2;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar button {
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+  background: #ddd;
+  border-radius: 6px;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background: #fff;
+}

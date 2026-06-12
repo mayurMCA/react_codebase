@@ -1,0 +1,211 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=DM+Sans:wght@400;500&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #fff8f0;
+  font-family: "DM Sans", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* ── Wrapper ── */
+.tbl-wrap {
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* ── Header ── */
+.tbl-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.tbl-title {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  font-weight: 500;
+  color: #412402;
+}
+
+.tbl-badge {
+  font-size: 1rem;
+  padding: 7px 18px;
+  border-radius: 9px;
+  background: #faeeda;
+  color: #633806;
+  border: 1px solid #ef9f27;
+  font-weight: 500;
+}
+
+/* ── Table container ── */
+.tbl-container {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #ef9f27;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(186, 117, 23, 0.12);
+}
+
+/* ── Table ── */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+/* ── Head ── */
+.user-table thead tr {
+  background: linear-gradient(90deg, #ba7517 0%, #ef9f27 60%, #fac775 100%);
+}
+
+.user-table thead th {
+  padding: 14px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #412402;
+  /* text-transform: uppercase; */
+  letter-spacing: 0.07em;
+  text-align: left;
+}
+
+.user-table thead th:first-child {
+  width: 52px;
+}
+.user-table thead th:last-child {
+  width: 120px;
+  text-align: center;
+}
+
+/* ── Body rows ── */
+.user-table tbody tr {
+  border-bottom: 1px solid #faeeda;
+  transition: background 0.15s ease;
+}
+
+.user-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.user-table tbody tr:nth-child(even) {
+  background: #fffbf4;
+}
+
+.user-table tbody tr:nth-child(odd) {
+  background: #ffffff;
+}
+
+.user-table tbody tr:hover {
+  background: #faeeda;
+}
+
+/* ── Body cells ── */
+.user-table tbody td {
+  padding: 12px 12px;
+  font-size: 0.875rem;
+  color: #2c2c2a;
+  /* overflow: hidden;
+  text-overflow: ellipsis; */
+  white-space: nowrap;
+}
+
+/* .td-email {
+  color: #854F0B;
+  font-size: 12px;
+} */
+
+/* ── ID badge ── */
+.badge-id {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #fac775;
+  color: #412402;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* ── Gender badges ── */
+.badge-gender {
+  display: inline-block;
+  padding: 3px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.badge-gender.male {
+  background: #e6f1fb;
+  color: #0c447c;
+  border: 1px solid #85b7eb;
+}
+
+.badge-gender.female {
+  background: #fbeaf0;
+  color: #72243e;
+  border: 1px solid #ed93b1;
+}
+
+.badge-gender.other {
+  background: #eeedfe;
+  color: #3c3489;
+  border: 1px solid #afa9ec;
+}
+
+/* ── Action buttons ── */
+.action-wrap {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.btn-edit,
+.btn-del {
+  border: none;
+  border-radius: 7px;
+  padding: 5px 11px;
+  font-size: 12px;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    opacity 0.15s,
+    transform 0.1s;
+}
+
+.btn-edit:hover,
+.btn-del:hover {
+  opacity: 0.8;
+  transform: scale(0.97);
+}
+
+.btn-edit {
+  background: #ef9f27;
+  color: #412402;
+}
+
+.btn-del {
+  background: #f09595;
+  color: #501313;
+  margin-right: 37px;
+}
+
+/* ── Footer ──
+.tbl-footer {
+  margin-top: 0.75rem;
+  font-size: 12px;
+  color: #854F0B;
+  text-align: right;
+} */
